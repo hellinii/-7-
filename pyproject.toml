@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "simplecalc-msk"
+version = "0.1.0"
+description = "A minimal yet safe arithmetic calculator with CLI support."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{name = "hellinii", email = "hellinii@example.com"}]
+license = {text = "MIT"}
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://github.com/hellinii/-7-"
+
+[project.scripts]
+simplecalc = "simplecalc.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
